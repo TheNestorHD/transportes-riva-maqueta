@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transportes Riva | Mudanzas y fletes en Santiago</title>
+  <meta name="description" content="Conoce los servicios de Transportes Riva en Santiago de Chile. Prueba el cotizador de mudanzas y fletes en esta página de demostración.">
+  <meta name="theme-color" content="#090b10">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Transportes Riva · Mudanzas y fletes en Santiago">
+  <meta property="og:description" content="Explora los servicios y prueba el cotizador en esta maqueta interactiva.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <link rel="icon" href="assets/riva.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/camion-santiago.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="inicio">
+  <a href="#contenido" class="skip">Saltar al contenido</a>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="house" viewBox="0 0 40 40"><path d="M3 18 20 4l17 14M7 15v19h11V23h6v11h9V15M26 9V6h5v7"/></symbol>
+    <symbol id="truck" viewBox="0 0 40 40"><path d="M8 29H4v-8m0-10V8h21v21H15m10-15h7l5 8v7h-3m-7 0h-2m1-7h11M2 15h11M1 20h8"/><circle cx="11.5" cy="30" r="3.5"/><circle cx="30.5" cy="30" r="3.5"/></symbol>
+    <symbol id="box" viewBox="0 0 40 40"><path d="m20 3 15 8.5v17L20 37 5 28.5v-17L20 3Zm0 17 15-8.5m-30 0L20 20v17M12.5 7.25l15 8.5v6"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M21.6 11.8a9.6 9.6 0 0 1-14.2 8.4L2 21.7l1.5-5.2a9.6 9.6 0 1 1 18.1-4.7Z"/><path stroke="none" fill="currentColor" d="M8.5 6.6q.65 0 .85.52l1.07 2.51c.21.53-.38 1.01-.93 1.68-.19.23-.11.49.07.78.9 1.42 2.08 2.37 3.65 3.02.42.19.62-.01.87-.29l.95-1.21c.19-.24.43-.25.8-.09l2.45 1.17c.29.14.35.33.31.67-.24 1.85-1.57 2.73-3.26 2.57-2.83-.27-6.35-2.68-8.11-5.6-1.47-2.41-1.2-4.02.12-5.36.28-.28.67-.37 1.16-.37Z"/></symbol>
+    <symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6.5h8M8 11h.2m3.8 0h.2m3.8 0h.2M8 14.5h.2m3.8 0h.2m3.8 0V18M8 18h.2m3.8 0h.2"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5Q15 3 13 3H5Q3 3 3 5v8q0 2 2 2"/></symbol>
+    <symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="1.5" width="14" height="21" rx="7"/><path d="M12 6v4"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-6 4V5a2 2 0 0 1 2-2ZM7 8h10m-10 5h6"/></symbol>
+  </svg>
+  <header class="header">
+    <nav class="shell nav" aria-label="Principal">
+      <a class="brand" href="#inicio" aria-label="Transportes Riva, inicio">
+          <img src="assets/riva.svg" width="55" height="40" alt="">
+          <span>Transportes <b>Riva</b></span>
+        </a>
+      <button class="icon-btn" id="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="nav-links" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+      <div id="nav-links">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Cómo trabajamos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#cotizador">Cotizador</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <a class="btn nav-cta" href="#contacto">Solicitar cotización</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="intro">
+      <img class="hero-photo" fetchpriority="high" src="assets/camion-santiago.webp" width="1672" height="941" alt="Camión de mudanzas frente a la cordillera en Santiago al atardecer">
+      <div class="shell hero-body">
+        <p class="place"><svg><use href="#pin"/></svg>Santiago de Chile</p>
+        <h1 id="intro">Movemos lo que<br><em>más te importa.</em></h1>
+        <p class="lead">Mudanzas y fletes en Santiago. Desde un solo mueble hasta tu hogar completo, planificamos cada traslado contigo.</p>
+        <div class="actions">
+          <a class="btn" href="#cotizador"><svg><use href="#calc"/></svg>Cotizar mi traslado</a>
+          <button class="btn outline whatsapp-trigger" type="button"><svg><use href="#wa"/></svg>Hablar por WhatsApp</button>
+        </div>
+        <a class="discover" href="#servicios"><svg><use href="#mouse"/></svg>Descubre nuestros servicios</a>
+      </div>
+    </section>
+    <section id="servicios" aria-label="Servicios">
+      <div class="shell services">
+        <details name="service">
+          <summary><svg><use href="#house"/></svg><span><strong>Mudanzas de hogar</strong>Casas y departamentos</span><svg><use href="#chev"/></svg></summary>
+          <div><p>Cuéntanos cuántas habitaciones tienes, qué muebles hay que desarmar y si hay ascensor en ambos lugares.</p>
+            <a class="link" href="#contacto" data-service="Mudanza de hogar">Consultar por una mudanza</a></div>
+        </details>
+        <details name="service">
+          <summary><svg><use href="#truck"/></svg><span><strong>Fletes y traslados</strong>Muebles, cajas y compras</span><svg><use href="#chev"/></svg></summary>
+          <div><p>Para retirar un sofá, un refrigerador o unas pocas cajas, indica las medidas y las comunas de retiro y entrega.</p>
+            <a class="link" href="#contacto" data-service="Flete o traslado">Consultar por un flete</a></div>
+        </details>
+        <details name="service">
+          <summary><svg><use href="#box"/></svg><span><strong>Cargas especiales</strong>Objetos frágiles o voluminosos</span><svg><use href="#chev"/></svg></summary>
+          <div><p>Indica el peso, las dimensiones y los cuidados que requiere cada objeto para evaluar el acceso y la forma de traslado.</p>
+            <a class="link" href="#contacto" data-service="Carga especial">Consultar por una carga</a></div>
+        </details>
+      </div>
+    </section>
+    <section id="nosotros" class="shell section split process">
+      <div class="gallery" id="galeria" aria-label="Galería de imágenes ilustrativas" role="region">
+        <figure>
+          <img src="assets/mudanza-equipo.webp" loading="lazy" width="1672" height="941" alt="Equipo de mudanza cargando cajas y muebles protegidos en un camión">
+          <figcaption>Preparación de la carga</figcaption>
+        </figure>
+        <figure hidden>
+          <img src="assets/camion-santiago.webp" loading="lazy" width="1672" height="941" alt="Camión recorriendo Santiago al atardecer">
+          <figcaption>En camino al destino</figcaption>
+        </figure>
+        <div class="controls">
+          <button class="icon-btn" id="gallery-prev" type="button" aria-label="Foto anterior"><svg><use href="#chev"/></svg></button>
+          <div class="dots"><button type="button" aria-label="Mostrar preparación" aria-current="true"></button><button type="button" aria-label="Mostrar recorrido" aria-current="false"></button></div>
+          <button class="icon-btn" id="gallery-next" type="button" aria-label="Foto siguiente"><svg><use href="#chev"/></svg></button>
+          <button class="icon-btn" id="play" type="button" aria-label="Reproducir galería"><svg viewBox="0 0 24 24"><path d="m7 4 12 8-12 8Z"/></svg></button>
+        </div>
+      </div>
+      <div>
+        <p class="kicker">Cómo trabajamos</p>
+        <h2>De la consulta <br><em>al traslado.</em></h2>
+        <ol class="steps">
+          <li><h3>Cuéntanos qué vas a mover</h3><p>Indica las comunas de origen y destino, la fecha y los objetos que necesitas trasladar.</p></li>
+          <li><h3>Revisamos el recorrido</h3><p>Evaluamos el volumen, la distancia y los accesos para preparar el presupuesto.</p></li>
+          <li><h3>Coordinamos la entrega</h3><p>Acordamos el horario de retiro y los detalles de la descarga antes de salir.</p></li>
+        </ol>
+        <a class="link" href="#cotizador">Empezar mi cotización</a>
+      </div>
+    </section>
+    <section class="tinted" id="cotizador">
+      <div class="shell section split">
+        <div>
+          <p class="kicker">Cotizador</p>
+          <h2>¿Cuánto cuesta <br><em>tu traslado?</em></h2>
+          <p class="copy">Ingresa el recorrido y el peso aproximado de tu carga para calcular un rango en pesos chilenos.</p>
+          <p class="note"><b>Simulador de demostración.</b> Las tarifas son ficticias y la distancia se ingresa a mano.</p>
+          <button class="link" type="button" id="example">Probar con un ejemplo</button>
+        </div>
+        <form class="panel" id="estimator-form" autocomplete="off">
+          <h3>Datos del traslado</h3>
+          <div class="row">
+            <label>Comuna de origen<input id="origen" required maxlength="80" placeholder="Ej. Providencia"></label>
+            <label>Comuna de destino<input id="destino" required maxlength="80" placeholder="Ej. Maipú"></label>
+          </div>
+          <div class="row">
+            <label>Distancia (km)<input id="distancia" type="number" min="1" max="1500" inputmode="numeric" required placeholder="Ej. 18"></label>
+            <label>Peso total (kg)<input id="peso" type="number" min="1" max="15000" inputmode="numeric" required placeholder="Ej. 250"></label>
+          </div>
+          <div class="row">
+            <label>Tipo de traslado<select id="tipo"><option value="flete">Flete pequeño</option><option value="mediana" selected>Mudanza mediana</option><option value="grande">Mudanza grande</option></select></label>
+            <label>Pisos por escalera<input id="pisos" type="number" min="0" max="30" value="0" required inputmode="numeric"></label>
+          </div>
+          <label class="check"><input id="ascensor" type="checkbox">Puedo usar el ascensor para toda la carga</label>
+          <button class="btn" type="submit"><svg><use href="#calc"/></svg>Calcular estimación</button>
+        </form>
+      </div>
+    </section>
+    <section id="preguntas" class="section shell split faq">
+      <div>
+        <p class="kicker">Preguntas frecuentes</p>
+        <h2>Antes de <br><em>la mudanza.</em></h2>
+      </div>
+      <div>
+        <details><summary>¿Cómo solicito una cotización?</summary><p>Indica qué necesitas transportar, desde dónde, hacia dónde y en qué fecha. Puedes usar el <a class="link" href="#contacto">formulario de contacto</a> para ver cómo quedaría tu consulta. En esta demo, el mensaje se puede copiar sin enviarlo.</p></details>
+        <details><summary>¿El precio del cotizador es definitivo?</summary><p>El simulador usa tarifas ficticias. Para definir el valor real hay que revisar el recorrido, el volumen de la carga y los accesos en ambos puntos.</p></details>
+        <details><summary>¿En qué zonas realizan traslados?</summary><p>La base es Santiago de Chile. Incluye ambas comunas en tu consulta para confirmar la cobertura y la disponibilidad para tu fecha.</p></details>
+        <details><summary>¿Qué información necesito para una carga especial?</summary><p>Incluye las medidas, el peso y el material del objeto. Si la entrada es estrecha o hay escaleras, describe el acceso para evaluar cómo moverlo.</p></details>
+      </div>
+    </section>
+    <section class="tinted" id="contacto">
+      <div class="shell section split">
+        <div>
+          <p class="kicker">Contacto</p>
+          <h2>¿Nos ponemos <br><em>en movimiento?</em></h2>
+          <p class="copy">Cuéntanos qué quieres trasladar y cuándo. Si ya calculaste un estimado, puedes incluir el recorrido en tu consulta.</p>
+          <button class="btn outline whatsapp-trigger" type="button"><svg><use href="#wa"/></svg>Consultar por WhatsApp</button>
+          <p class="city"><svg><use href="#pin"/></svg>Santiago, Región Metropolitana</p>
+        </div>
+        <form class="panel" id="contact-form" autocomplete="off">
+          <h3>Solicita una cotización</h3>
+          <label>Nombre y apellido<input id="contact-name" required placeholder="Tu nombre" maxlength="90"></label>
+          <div class="row contact-method">
+            <label>Teléfono<input id="contact-phone" type="tel" maxlength="25" placeholder="+56 9 1234 5678" aria-describedby="help"></label>
+            <label>Correo electrónico<input id="contact-email" type="email" maxlength="150" placeholder="nombre@ejemplo.cl" aria-describedby="help"></label>
+          </div>
+          <p class="hint" id="help">Indica un teléfono o un correo. Puedes usar datos de ejemplo.</p>
+          <label>¿Qué necesitas trasladar?<select id="contact-service"><option>Mudanza de hogar</option><option>Flete o traslado</option><option>Carga especial</option><option>Otro</option></select></label>
+          <div id="attachment" hidden>
+            <p id="route-info"></p>
+            <button class="link" type="button" id="detach">Quitar recorrido</button>
+          </div>
+          <label>Detalles del traslado<textarea id="contact-message" rows="3" maxlength="1200" placeholder="Origen, destino, fecha tentativa y objetos que necesitas mover…" required></textarea></label>
+          <p class="hint">Formulario de demostración. Tus datos no se envían ni se guardan.</p>
+          <button type="submit" class="btn"><svg><use href="#chat"/></svg>Preparar consulta</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="shell">
+    <div class="foot-links">
+      <a class="brand" href="#inicio" aria-label="Transportes Riva, inicio">
+          <img src="assets/riva.svg" width="55" height="40" alt="">
+          <span>Transportes <b>Riva</b></span>
+        </a>
+      <nav aria-label="Pie de página">
+        <a href="#servicios">Servicios</a><a href="#galeria">Galería</a><a href="#cotizador">Cotizador</a><a href="#preguntas">Preguntas frecuentes</a><a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="legal"><span>© <span id="year"></span> Transportes Riva · Santiago de Chile</span><span>Maqueta interactiva · Imágenes ilustrativas generadas con IA</span><a href="#inicio">Volver al inicio</a></div>
+  </footer>
+  <button class="whatsapp-trigger" id="floating-wa" type="button" aria-label="Consultar por WhatsApp"><svg><use href="#wa"/></svg></button>
+  <dialog id="whatsapp-dialog" aria-labelledby="wa-title" aria-describedby="wa-description">
+    <button class="icon-btn close" type="button" aria-label="Cerrar"><svg><use href="#close"/></svg></button>
+    <p class="kicker">Demostración</p>
+    <h2 id="wa-title">WhatsApp</h2>
+    <p id="wa-description">Este botón es una demo. En la página final abrirá un chat con Transportes Riva. Aquí puedes probar el formulario sin enviar ningún mensaje.</p>
+    <a class="btn" href="#contacto" id="dialog-to-contact">Ir al formulario</a>
+  </dialog>
+  <dialog id="result-card" aria-labelledby="price-title">
+    <button class="icon-btn close" type="button" aria-label="Cerrar"><svg><use href="#close"/></svg></button>
+    <p class="kicker">Cotizador de demostración</p>
+    <h2 id="price-title">Tu estimación</h2>
+    <p>El cálculo usa tarifas ficticias. El precio real se confirma con Transportes Riva.</p>
+    <strong id="result-price"></strong>
+    <p id="result-detail" class="summary"></p>
+    <a href="#contacto" class="btn" id="use-estimate">Usar recorrido en mi consulta</a>
+    <button class="btn outline" id="copy-estimate" type="button"><svg><use href="#copy"/></svg>Copiar resumen</button>
+    <p class="status" role="status"></p>
+  </dialog>
+  <dialog id="contact-dialog" aria-labelledby="contact-title">
+    <button class="icon-btn close" type="button" aria-label="Cerrar"><svg><use href="#close"/></svg></button>
+    <p class="kicker">Formulario de demostración</p>
+    <h2 id="contact-title">Tu consulta está lista</h2>
+    <p>Esta es una demo. No se envió ningún mensaje. Así recibiría tu consulta el equipo de Transportes Riva.</p>
+    <p class="summary" id="contact-response"></p>
+    <button id="copy-contact" type="button" class="btn"><svg><use href="#copy"/></svg>Copiar mensaje</button>
+    <button type="button" class="btn outline close">Volver a editar</button>
+    <p class="status" role="status"></p>
+  </dialog>
+</body>
+</html>
